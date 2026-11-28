@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-11-28T13:34:19.412Z",
+  "updatedAt": "2026-11-28T21:16:49.410Z",
   "marketStatus": "美股休市",
   "stocks": [
     {
@@ -58,88 +58,26 @@
   "crypto": [
     {
       "symbol": "BTC",
-      "price": 59307,
-      "change": -3.355278167063194
+      "price": 59307.7,
+      "change": -0.9163628830430265
     },
     {
       "symbol": "ETH",
-      "price": 1647.78,
-      "change": -4.099591437650595
+      "price": 1645.72,
+      "change": -1.3410547392526717
     },
     {
       "symbol": "BNB",
-      "price": 551.56,
-      "change": -2.0545877506082166
+      "price": 550.67,
+      "change": -0.5669814557339136
     },
     {
       "symbol": "OKB",
-      "price": 82.27,
-      "change": -2.5929434051622047
+      "price": 82.61,
+      "change": -1.0895593869731761
     }
   ],
   "history": [
-    {
-      "timestamp": "2026-10-28T01:57:33.790Z",
-      "stocks": [
-        {
-          "symbol": "NVDA",
-          "price": 217.94,
-          "change": 0.898148148148147
-        },
-        {
-          "symbol": "TSLA",
-          "price": 407.46,
-          "change": 4.044737245288794
-        },
-        {
-          "symbol": "AAPL",
-          "price": 347.1,
-          "change": 0.9275682591375644
-        },
-        {
-          "symbol": "MSTR",
-          "price": 141.4,
-          "change": 1.1300243169789819
-        },
-        {
-          "symbol": "STRC",
-          "price": 99.49,
-          "change": 0.32267822930320983
-        }
-      ],
-      "indices": {
-        "nasdaq": {
-          "price": 26477.81,
-          "change": 1.1785911626488679
-        },
-        "sp500": {
-          "price": 7722.6,
-          "change": 0.5969958719617746
-        }
-      },
-      "crypto": [
-        {
-          "symbol": "BTC",
-          "price": 80976.1,
-          "change": 1.1740907886911602
-        },
-        {
-          "symbol": "ETH",
-          "price": 2356.88,
-          "change": 1.4990934812473329
-        },
-        {
-          "symbol": "BNB",
-          "price": 745.72,
-          "change": 0.24196150123670132
-        },
-        {
-          "symbol": "OKB",
-          "price": 110.11,
-          "change": 0.8518043597728453
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-28T08:03:25.659Z",
       "stocks": [
@@ -7515,6 +7453,68 @@
           "symbol": "OKB",
           "price": 82.27,
           "change": -2.5929434051622047
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-28T21:16:49.410Z",
+      "stocks": [
+        {
+          "symbol": "NVDA",
+          "price": 150.49,
+          "change": 0.7970529135967834
+        },
+        {
+          "symbol": "TSLA",
+          "price": 400,
+          "change": 5.224391013837011
+        },
+        {
+          "symbol": "AAPL",
+          "price": 358.54,
+          "change": 0.8324427695596031
+        },
+        {
+          "symbol": "MSTR",
+          "price": 81.62,
+          "change": 2.0760380190095185
+        },
+        {
+          "symbol": "STRC",
+          "price": 98.9,
+          "change": 2.021869197441725
+        }
+      ],
+      "indices": {
+        "nasdaq": {
+          "price": 24129.5,
+          "change": 2.3051875740673324
+        },
+        "sp500": {
+          "price": 7297.49,
+          "change": 1.5970139695215508
+        }
+      },
+      "crypto": [
+        {
+          "symbol": "BTC",
+          "price": 59307.7,
+          "change": -0.9163628830430265
+        },
+        {
+          "symbol": "ETH",
+          "price": 1645.72,
+          "change": -1.3410547392526717
+        },
+        {
+          "symbol": "BNB",
+          "price": 550.67,
+          "change": -0.5669814557339136
+        },
+        {
+          "symbol": "OKB",
+          "price": 82.61,
+          "change": -1.0895593869731761
         }
       ]
     }
