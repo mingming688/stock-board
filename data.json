@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-11-29T10:35:35.655Z",
+  "updatedAt": "2026-11-29T18:51:04.810Z",
   "marketStatus": "美股休市",
   "stocks": [
     {
@@ -43,8 +43,8 @@
     "nasdaq": {
       "symbol": "^IXIC",
       "price": 24129.5,
-      "change": 2.3051875740673324,
-      "previousClose": 23585.803,
+      "change": 2.305200586793752,
+      "previousClose": 23585.8,
       "marketState": ""
     },
     "sp500": {
@@ -58,88 +58,26 @@
   "crypto": [
     {
       "symbol": "BTC",
-      "price": 58434.7,
-      "change": -1.3553891447324022
+      "price": 60670.1,
+      "change": 1.9535319858303812
     },
     {
       "symbol": "ETH",
-      "price": 1612.51,
-      "change": -2.2596815352256936
+      "price": 1672.84,
+      "change": 1.4235824804772772
     },
     {
       "symbol": "BNB",
-      "price": 542.31,
-      "change": -1.4322325014995019
+      "price": 560.16,
+      "change": 1.3130765056972311
     },
     {
       "symbol": "OKB",
-      "price": 82.22,
-      "change": 0.07302823758520238
+      "price": 84.37,
+      "change": 1.9946808510638367
     }
   ],
   "history": [
-    {
-      "timestamp": "2026-10-28T20:12:42.022Z",
-      "stocks": [
-        {
-          "symbol": "NVDA",
-          "price": 215.38,
-          "change": -1.174635220702947
-        },
-        {
-          "symbol": "TSLA",
-          "price": 404.22,
-          "change": -0.795170078044459
-        },
-        {
-          "symbol": "AAPL",
-          "price": 343.83,
-          "change": -0.9420916162489307
-        },
-        {
-          "symbol": "MSTR",
-          "price": 145.16,
-          "change": 2.659123055162653
-        },
-        {
-          "symbol": "STRC",
-          "price": 99.92,
-          "change": 0.4322042416323318
-        }
-      ],
-      "indices": {
-        "nasdaq": {
-          "price": 26549.852,
-          "change": 0.2720844359861999
-        },
-        "sp500": {
-          "price": 7743.98,
-          "change": 0.27684976562296637
-        }
-      },
-      "crypto": [
-        {
-          "symbol": "BTC",
-          "price": 81368.4,
-          "change": 0.7200442647118859
-        },
-        {
-          "symbol": "ETH",
-          "price": 2371.81,
-          "change": 1.0166358595194038
-        },
-        {
-          "symbol": "BNB",
-          "price": 755.5,
-          "change": 0.8651304371044857
-        },
-        {
-          "symbol": "OKB",
-          "price": 111.38,
-          "change": 1.9123433067984161
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-29T00:00:24.353Z",
       "stocks": [
@@ -7515,6 +7453,68 @@
           "symbol": "OKB",
           "price": 82.22,
           "change": 0.07302823758520238
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T18:51:04.810Z",
+      "stocks": [
+        {
+          "symbol": "NVDA",
+          "price": 150.49,
+          "change": 0.7970529135967834
+        },
+        {
+          "symbol": "TSLA",
+          "price": 400,
+          "change": 5.224391013837011
+        },
+        {
+          "symbol": "AAPL",
+          "price": 358.54,
+          "change": 0.8324427695596031
+        },
+        {
+          "symbol": "MSTR",
+          "price": 81.62,
+          "change": 2.0760380190095185
+        },
+        {
+          "symbol": "STRC",
+          "price": 98.9,
+          "change": 2.021869197441725
+        }
+      ],
+      "indices": {
+        "nasdaq": {
+          "price": 24129.5,
+          "change": 2.305200586793752
+        },
+        "sp500": {
+          "price": 7297.49,
+          "change": 1.5970139695215508
+        }
+      },
+      "crypto": [
+        {
+          "symbol": "BTC",
+          "price": 60670.1,
+          "change": 1.9535319858303812
+        },
+        {
+          "symbol": "ETH",
+          "price": 1672.84,
+          "change": 1.4235824804772772
+        },
+        {
+          "symbol": "BNB",
+          "price": 560.16,
+          "change": 1.3130765056972311
+        },
+        {
+          "symbol": "OKB",
+          "price": 84.37,
+          "change": 1.9946808510638367
         }
       ]
     }
